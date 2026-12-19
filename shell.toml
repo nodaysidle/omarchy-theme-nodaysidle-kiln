@@ -17,7 +17,7 @@ active-border            = "#E8703A"
 active-border-foreground = "#F5CE6B"
 
 [controls]
-normal-color        = "#6B5B4E"
+normal-color        = "#8B7766"
 normal-fill-alpha   = 0.06
 normal-border       = "#3A2C24"
 normal-border-width = 1
@@ -78,9 +78,9 @@ background-alpha = 0.96
 text             = "#EDE3D6"
 border           = "#E8703A"
 border-alpha     = 0.85
-urgency-low      = "#6B5B4E"
+urgency-low      = "#6E5E50"
 urgency-normal   = "#E8703A"
-urgency-critical = "#D64545"
+urgency-critical = "#D74949"
 
 [osd]
 background       = "#080605"
@@ -93,4 +93,4 @@ fill             = "#E8703A"
 [corgi]
 accent = "#E8703A"
 warm   = "#E9B44C"
-hot    = "#D64545"
+hot    = "#D74949"

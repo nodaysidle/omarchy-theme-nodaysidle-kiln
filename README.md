@@ -23,9 +23,9 @@ Anchored in an unyielding warm dark ground (`#100C0A` — not neutral gray) pair
 | **Ember** | `#E8703A` | Primary accent, forge mouth rail, cursor focus |
 | **Sulphur** | `#E9B44C` | Warning states, secondary values, hover highlights |
 | **Olive Signal** | `#8FA65B` | Success, connected badges, clean git additions |
-| **Brick** | `#D64545` | Error states, alerts, destructive triggers |
+| **Brick** | `#D74949` | Error states, alerts, destructive triggers |
 | **Bone** | `#EDE3D6` | Primary high-contrast text (eliminates white glare) |
-| **Ash** | `#6B5B4E` | Muted labels, comments, secondary telemetry |
+| **Ash** | `#8B7766` | Dim text, comments, secondary telemetry (muted UI: `#6E5E50`) |
 | **Slate Umber** | `#6E8598` | Deliberately desaturated blue ANSI (no cold bolts) |
 | **Clay Cyan** | `#7FA89A` | Deliberately desaturated cyan ANSI (calm telemetry) |
 
