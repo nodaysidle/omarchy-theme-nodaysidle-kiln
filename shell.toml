@@ -19,9 +19,9 @@ active-border-foreground = "#F5CE6B"
 [controls]
 normal-color        = "#8B7766"
 normal-fill-alpha   = 0.06
-normal-border       = "#3A2C24"
+normal-border       = "#715646"
 normal-border-width = 1
-normal-border-alpha = 0.70
+normal-border-alpha = 1.0
 
 hover-cursor-color        = "#E9B44C"
 hover-cursor-fill-alpha   = 0.14
@@ -51,15 +51,15 @@ base-size = 11
 background       = "#080605"
 background-alpha = 0.97
 text             = "#EDE3D6"
-border           = "#3A2C24"
-border-alpha     = 0.85
+border           = "#715646"
+border-alpha     = 1.0
 
 [tooltip]
 background       = "#080605"
 background-alpha = 0.98
 text             = "#EDE3D6"
-border           = "#3A2C24"
-border-alpha     = 0.80
+border           = "#715646"
+border-alpha     = 1.0
 
 [workspaces]
 style            = "ticks"
@@ -86,8 +86,8 @@ urgency-critical = "#D74949"
 background       = "#080605"
 background-alpha = 0.94
 text             = "#EDE3D6"
-border           = "#3A2C24"
-border-alpha     = 0.70
+border           = "#715646"
+border-alpha     = 1.0
 fill             = "#E8703A"
 
 [corgi]
