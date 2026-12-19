@@ -19,7 +19,7 @@ active-border-foreground = "#F5CE6B"
 [controls]
 normal-color        = "#8B7766"
 normal-fill-alpha   = 0.06
-normal-border       = "#715646"
+normal-border       = "#745948"
 normal-border-width = 1
 normal-border-alpha = 1.0
 
@@ -51,14 +51,14 @@ base-size = 11
 background       = "#080605"
 background-alpha = 0.97
 text             = "#EDE3D6"
-border           = "#715646"
+border           = "#745948"
 border-alpha     = 1.0
 
 [tooltip]
 background       = "#080605"
 background-alpha = 0.98
 text             = "#EDE3D6"
-border           = "#715646"
+border           = "#745948"
 border-alpha     = 1.0
 
 [workspaces]
@@ -86,7 +86,7 @@ urgency-critical = "#D74949"
 background       = "#080605"
 background-alpha = 0.94
 text             = "#EDE3D6"
-border           = "#715646"
+border           = "#745948"
 border-alpha     = 1.0
 fill             = "#E8703A"
 
